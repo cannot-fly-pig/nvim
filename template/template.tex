@@ -1,0 +1,88 @@
+\documentclass[dvipdfmx,11pt,a4paper]{jsarticle}
+
+
+\usepackage{amsmath,amssymb}
+\usepackage{bm}
+\usepackage[dvipdfmx]{graphicx}
+\usepackage[dvipdfmx]{color}
+\usepackage{ascmac}
+\usepackage{title}
+\usepackage{siunitx}
+\usepackage{url}
+\usepackage{pdfpages}
+\usepackage[absolute]{textpos}
+
+\usepackage{amsmath}
+\usepackage{siunitx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{listings,jvlisting}
+\usepackage{subcaption}
+\usepackage{lscape}
+\lstset{
+  basicstyle={\ttfamily},
+
+  identifierstyle={\small},
+
+  commentstyle={\small\itshape},
+  keywordstyle={\small\bfseries},
+  ndkeywordstyle={\small},
+  stringstyle={\small\ttfamily},
+  frame={tb},
+  breaklines=true,
+  columns=[l]{fullflexible},
+  numbers=left,
+  xrightmargin=0zw,
+  xleftmargin=3zw,
+  numberstyle={\scriptsize},
+  stepnumber=1,
+  numbersep=1zw,
+  lineskip=-0.5ex
+}
+
+\setlength{\textwidth}{\fullwidth}
+\setlength{\textheight}{40\baselineskip}
+\addtolength{\textheight}{\topskip}
+
+\setlength{\voffset}{-0.2in}
+\setlength{\topmargin}{0pt}
+\setlength{\headheight}{0pt}
+
+\setlength{\headsep}{0pt}
+
+\setlength{\jot}{8pt}
+
+\newcommand{\divergence}{\mathrm{div}\,}  %ダイバージェンス
+\newcommand{\grad}{\mathrm{grad}\,}  %グラディエント
+\newcommand{\rot}{\mathrm{rot}\,}  %ローテーション
+
+
+\renewcommand{\labelenumi}{(\arabic{enumi})}
+
+\sisetup{range-phrase={$\sim$},exponent-product=\cdot,parse-numbers=false,list-final-separator={,}}
+
+\title{title}
+\expdate{\today}
+\subject{エネルギーメカニクス専門実験}
+\class{工学システム学類}
+\grade{3年}
+\mynumber{202311554}
+\author{木下翔太}
+
+\coauthor{
+\textbf{後藤修一}\\
+\textbf{福田裕也}\\
+\textbf{長谷川仁恵}\\
+\textbf{羽尻帆乃加}\\
+
+\textbf{河邉陽哉}\\
+\textbf{槇本千輝}\\
+
+}
+\begin{document}
+
+%\includepdf{hyousi.pdf}
+
+\maketitle
+
+\end{document}
