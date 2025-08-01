@@ -10,7 +10,6 @@ vim.keymap.set('n', '<leader>fh', builtin.help_tags, { desc = 'Telescope help ta
 
 vim.keymap.set('n', '<leader>tt', '<cmd>FloatermToggle<cr>')
 vim.keymap.set('n', '<leader>tn', '<cmd>FloatermToggle<cr>')
-vim.keymap.set('t', '<ESC>', '<cmd>FloatermToggle<cr>')
 vim.keymap.set('t', '<C-n>', '<cmd>FloatermNew<cr>')
 vim.keymap.set('t', '<C-q>', '<cmd>FloatermKill<cr>')
 vim.keymap.set('t', '<C-h>', '<cmd>FloatermPrev<cr>')
@@ -26,3 +25,5 @@ vim.keymap.set('n', '<C-y>', '<cmd>CopyVisualLines<cr>')
 vim.keymap.set('n', '<C-j>', '<cmd>VimtexView<cr>')
 
 vim.keymap.set('n', '<leader>ll', '<Cmd>VimtexCompile<CR>')
+
+vim.keymap.set('n', '<leader>fl', '<Cmd>lua MiniFiles.open()<CR>')

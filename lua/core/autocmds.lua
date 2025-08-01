@@ -1,6 +1,7 @@
 local function on_cursor_hold()
   if vim.lsp.status() then
     vim.diagnostic.open_float()
+    vim.lsp.buf.hover()
   end
 end
 
@@ -12,3 +13,7 @@ vim.api.nvim_create_autocmd({ "CursorHold" }, { group = diagnostic_hover_augroup
 local template_augroup_name = "template"
 vim.api.nvim_create_augroup(template_augroup_name, { clear = true })
 vim.api.nvim_create_autocmd({ 'BufNewFile' }, { group = template_augroup_name,  pattern = '*.tex', command = "execute '0r ' . fnameescape(stdpath('config') . '/template/template.tex')",})
+
+local write_augroup_name = "when-write"
+vim.api.nvim_create_augroup(write_augroup_name, { clear = true })
+vim.api.nvim_create_autocmd({ 'BufWritePre' }, { group = write_augroup_name, callback = function() vim.lsp.buf.format() end })

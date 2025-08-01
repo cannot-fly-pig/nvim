@@ -14,12 +14,12 @@ export class Config extends BaseConfig {
         "TextChangedT",
       ],
       backspaceCompletion: true,
-      sources: [ "vsnip", "around", "file" ],
+      sources: ["vsnip", "around", "file"],
       sourceOptions: {
         _: {
           ignoreCase: true,
-          matchers: [ "matcher_fuzzy" ],
-          sorters: [ "sorter_fuzzy" ],
+          matchers: ["matcher_fuzzy"],
+          sorters: ["sorter_fuzzy"],
           converters: ["converter_fuzzy"],
           timeout: 1000,
           minAutoCompleteLength: 1,
@@ -37,27 +37,31 @@ export class Config extends BaseConfig {
           mark: "lsp",
           maxItems: 15,
           forceCompletionPattern: "\\.\\w*|::\\w*|->\\w*",
-          matchers: [ "matcher_head" ],
+          matchers: ["matcher_head"],
         },
         vsnip: {
           mark: "vsnip",
           dup: "keep",
         },
         buffer: {
-          mark: "B"
+          mark: "B",
         },
         "nvim-lua": {
           mark: "",
           forceCompletionPattern: "\\.\\w*",
         },
         skkeleton: {
-          mark: "s",
+          mark: "S",
           isVolatile: true,
-          matchers: ['skkeleton'],
+          matchers: ["skkeleton"],
           sorters: [],
           converters: [],
           maxItems: 15,
-        }
+        },
+        treesitter: {
+          mark: "T",
+          maxItems: 5,
+        },
       },
       sourceParams: {
         lsp: {
@@ -65,13 +69,13 @@ export class Config extends BaseConfig {
           enableAdditionalTextEdit: true,
           snippetEngine: async (body: string) =>
             await args.denops.call("vsnip#anonymous", body),
-        }
+        },
       },
       filterParams: {
         matcher_fuzzy: {
-          splitMode: "word"
-        }
-      }
+          splitMode: "word",
+        },
+      },
     });
 
     args.contextBuilder.patchFiletype("lua", {
@@ -79,20 +83,28 @@ export class Config extends BaseConfig {
     });
 
     args.contextBuilder.patchFiletype("tex", {
-      sources: ["skkeleton", "vsnip", "lsp", "around", "buffer", "file"],
+      sources: [
+        "skkeleton",
+        "treesitter",
+        "vsnip",
+        "lsp",
+        "around",
+        "buffer",
+        "file",
+      ],
     });
 
     // Enable resolveItem for TS
     for (const fileType of ["typescript", "typescriptreact", "tsx"]) {
       args.contextBuilder.patchFiletype(fileType, {
-        sources: ["vsnip", "lsp","around", "buffer", "file"],
+        sources: ["vsnip", "lsp", "treesitter", "around", "buffer", "file"],
       });
     }
 
     // Other filetypes without resolveItem
     for (const fileType of ["graphql", "c", "cpp"]) {
       args.contextBuilder.patchFiletype(fileType, {
-        sources: ["vsnip", "lsp", "around", "buffer", "file"],
+        sources: ["vsnip", "lsp", "treesitter", "around", "buffer", "file"],
       });
     }
 

@@ -13,11 +13,12 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 require('core.options')
-require('core.keymaps')
 require('core.autocmds')
 require('core.utils')
 
 require('lazy').setup(require('plugins'))
+
+require('core.keymaps')
 
 require('config.lsp')
 require('config.ddc')

@@ -94,6 +94,7 @@ return {
       'hrsh7th/vim-vsnip',
       'uga-rosa/ddc-source-vsnip',
       'vim-skk/skkeleton',
+      'delphinus/ddc-treesitter',
      },
   },
   { "delphinus/skkeleton_indicator.nvim", opts = {} },
@@ -102,7 +103,7 @@ return {
     build = ':TSUpdate',
     dependencies = {
       'nvim-treesitter/nvim-treesitter-textobjects',
-      'nvim-treesitter/nvim-treesitter-context',
+      { 'nvim-treesitter/nvim-treesitter-context', opts= { enable = true } },
     },
     main = 'nvim-treesitter.configs',
     opts = {
@@ -112,5 +113,14 @@ return {
     config = function()
       require('nvim-treesitter').setup()
     end,
+  },
+  {
+    'matsui54/denops-signature_help',
+    init = function()
+      vim.g.signature_help_config = { contentsStyle = 'full', viewStyle = 'floating' }
+    end,
+    config = function()
+      vim.fn['signature_help#enable']()
+    end
   }
 }
