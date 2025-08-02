@@ -43,8 +43,36 @@ return {
   },
   { 
     'nvim-lualine/lualine.nvim',
+    dependencies ={
+      'archibate/lualine-time'
+    },
     config = function()
-      require('lualine').setup()
+      require('lualine').setup({
+        options = {
+
+            theme = 'auto',
+        },
+        sections = {
+            lualine_a = {'mode'},
+            lualine_b = {'branch', 'diff', 'diagnostics'},
+            lualine_c = {'filename'},
+            lualine_x = {'cdate', 'ctime'},
+            lualine_y = {'progress'},
+            lualine_z = {'location'},
+        },
+        inactive_sections = {
+            lualine_a = {},
+            lualine_b = {},
+            lualine_c = {'filename'},
+            lualine_x = {'location'},
+            lualine_y = {},
+            lualine_z = {},
+        },
+        tabline = {},
+        winbar = {},
+        inactive_winbar = {},
+        extensions = {}
+      })
     end,
   },
   { 
@@ -60,7 +88,6 @@ return {
     end,
   },
   { 'nvim-telescope/telescope.nvim' },
-  { 'voldikss/vim-floaterm' },
   { 'cohama/lexima.vim' },
   { 'preservim/nerdcommenter' },
   { 'tpope/vim-repeat' },
@@ -122,5 +149,28 @@ return {
     config = function()
       vim.fn['signature_help#enable']()
     end
-  }
+  },
+  {'akinsho/toggleterm.nvim', version = "*",
+  config = function()
+    require("toggleterm").setup({
+      direction = 'float',
+      float_opts = {
+        border = 'curved',
+        winblend = 30,
+        height = 45,
+        width = 180,
+      }
+    })
+    vim.keymap.set('t', '<ESC>', [[<C-\><C-n>]], { silent = true })
+  end, 
+  },
+  {'tversteeg/registers.nvim', opts={}},
+  {
+    "rachartier/tiny-inline-diagnostic.nvim",
+
+    event = "VeryLazy",
+    config = function()
+        require("tiny-inline-diagnostic").setup()
+    end,
+  },
 }

@@ -1,6 +1,5 @@
 local function on_cursor_hold()
   if vim.lsp.status() then
-    vim.diagnostic.open_float()
     vim.lsp.buf.hover()
   end
 end

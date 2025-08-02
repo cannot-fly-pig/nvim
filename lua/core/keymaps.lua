@@ -8,12 +8,8 @@ vim.keymap.set('n', '<leader>fg', builtin.live_grep, { desc = 'Telescope live gr
 vim.keymap.set('n', '<leader>fb', builtin.buffers, { desc = 'Telescope buffers' })
 vim.keymap.set('n', '<leader>fh', builtin.help_tags, { desc = 'Telescope help tags' })
 
-vim.keymap.set('n', '<leader>tt', '<cmd>FloatermToggle<cr>')
-vim.keymap.set('n', '<leader>tn', '<cmd>FloatermToggle<cr>')
-vim.keymap.set('t', '<C-n>', '<cmd>FloatermNew<cr>')
-vim.keymap.set('t', '<C-q>', '<cmd>FloatermKill<cr>')
-vim.keymap.set('t', '<C-h>', '<cmd>FloatermPrev<cr>')
-vim.keymap.set('t', '<C-l>', '<cmd>FloatermNext<cr>')
+vim.keymap.set('n', '<c-t>', '<Cmd>ToggleTerm<CR>', { silent = true })
+vim.keymap.set('t', '<c-t>', '<Cmd>ToggleTerm<CR>', { silent = true })
 
 vim.keymap.set('n', '<C-h>', '<cmd>bprev<cr>')
 vim.keymap.set('n', '<C-l>', '<cmd>bnext<cr>')

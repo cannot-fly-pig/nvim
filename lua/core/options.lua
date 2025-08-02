@@ -11,3 +11,4 @@ opt.autoread = true
 opt.scrolloff = 8
 
 vim.g.vsnip_snippet_dir = vim.fn.expand('~/.vsnip')
+
