@@ -23,3 +23,9 @@ vim.keymap.set('n', '<C-j>', '<cmd>VimtexView<cr>')
 vim.keymap.set('n', '<leader>ll', '<Cmd>VimtexCompile<CR>')
 
 vim.keymap.set('n', '<leader>fl', '<Cmd>lua MiniFiles.open()<CR>')
+
+vim.keymap.set('n', '<leader>lj', '<cmd>lua vim.lsp.buf.references()<CR>')
+vim.keymap.set('n', '<leader>lf', '<cmd>lua vim.lsp.buf.code_action()<CR>')
+
+vim.keymap.set('n', 'ff', '<cmd>FuzzyMotion<CR>')
+

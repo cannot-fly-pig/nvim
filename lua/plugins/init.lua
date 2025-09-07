@@ -167,10 +167,26 @@ return {
   {'tversteeg/registers.nvim', opts={}},
   {
     "rachartier/tiny-inline-diagnostic.nvim",
-
     event = "VeryLazy",
     config = function()
         require("tiny-inline-diagnostic").setup()
     end,
   },
+  { 
+    'lambdalisue/kensaku.vim', 
+    dependencies = {
+      'lambdalisue/kensaku-command.vim',
+      'lambdalisue/kensaku-search.vim',
+      'yuki-yano/fuzzy-motion.vim',
+    },
+    config = function()
+      vim.api.nvim_set_keymap(
+        'c',
+        '<CR>',
+        '<Plug>(kensaku-search-replace)<CR>',
+        { noremap = true, silent = true }
+      )
+    end
+  },
+  { 'psliwka/vim-smoothie' }
 }
