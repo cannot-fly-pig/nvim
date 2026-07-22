@@ -1,5 +1,10 @@
 return {
   {
+    'folke/which-key.nvim',
+    event = 'VeryLazy',
+    opts = {},
+  },
+  {
     'shellRaining/hlchunk.nvim',
     event = { 'BufReadPre', 'BufNewFile' },
     config = function()

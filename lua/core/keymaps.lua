@@ -1,6 +1,6 @@
 local opts = { noremap = true, silent = true }
 vim.g.mapleader = ' '
-vim.keymap.set('n', '<leader>m', '<cmd>lua MiniFiles.open()<cr>', opts)
+vim.keymap.set('n', '<leader>m', '<cmd>lua MiniFiles.open()<cr>', { noremap = true, silent = true, desc = 'File explorer (mini.files)' })
 
 local builtin = require('telescope.builtin')
 vim.keymap.set('n', '<leader>ff', builtin.find_files, { desc = 'Telescope find files' })
@@ -20,12 +20,12 @@ vim.keymap.set('n', '<C-y>', '<cmd>CopyVisualLines<cr>')
 
 vim.keymap.set('n', '<C-j>', '<cmd>VimtexView<cr>')
 
-vim.keymap.set('n', '<leader>ll', '<Cmd>VimtexCompile<CR>')
+vim.keymap.set('n', '<leader>ll', '<Cmd>VimtexCompile<CR>', { desc = 'Vimtex compile' })
 
-vim.keymap.set('n', '<leader>fl', '<Cmd>lua MiniFiles.open()<CR>')
+vim.keymap.set('n', '<leader>fl', '<Cmd>lua MiniFiles.open()<CR>', { desc = 'File explorer (mini.files)' })
 
-vim.keymap.set('n', '<leader>lj', '<cmd>lua vim.lsp.buf.references()<CR>')
-vim.keymap.set('n', '<leader>lf', '<cmd>lua vim.lsp.buf.code_action()<CR>')
+vim.keymap.set('n', '<leader>lj', '<cmd>lua vim.lsp.buf.references()<CR>', { desc = 'LSP references' })
+vim.keymap.set('n', '<leader>lf', '<cmd>lua vim.lsp.buf.code_action()<CR>', { desc = 'LSP code action' })
 
 vim.keymap.set('n', 'ff', '<cmd>FuzzyMotion<CR>')
 
