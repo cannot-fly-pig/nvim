@@ -134,12 +134,10 @@ return {
     },
     main = 'nvim-treesitter.configs',
     opts = {
-      ensure_installed = {'c', 'lua', 'vim', 'vimdoc', 'typescript', 'latex'},
-      highlight = { enabale = true },
+      ensure_installed = {'c', 'cpp', 'lua', 'vim', 'vimdoc', 'typescript', 'tsx', 'rust', 'c_sharp', 'latex'},
+      -- vimtex's own syntax handling conflicts with treesitter latex highlighting
+      highlight = { enable = true, disable = { 'latex' } },
     },
-    config = function()
-      require('nvim-treesitter').setup()
-    end,
   },
   {
     'matsui54/denops-signature_help',

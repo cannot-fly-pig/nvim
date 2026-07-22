@@ -34,8 +34,42 @@ vim.lsp.config("denols", {
   workspace_required = true,
   capabilities = capabilities,
 })
-
 vim.lsp.enable("denols")
+
+vim.lsp.config("rust_analyzer", {
+  capabilities = capabilities,
+  workspace_required = true,
+  settings = {
+    ["rust-analyzer"] = {
+      imports = {
+        granularity = {
+          group = "module",
+        },
+        prefix = "self",
+      },
+      cargo = {
+        buildScripts = {
+          enable = true,
+        },
+      },
+      procMacro = {
+        enable = true,
+      },
+      check = {
+        command = "clippy",
+      },
+    },
+  },
+})
+
+vim.lsp.enable("rust_analyzer")
+
+vim.lsp.config("csharp_ls", {
+  capabilities = capabilities,
+  cmd = { vim.fn.expand("~/.dotnet/tools/csharp-ls") },
+})
+
+vim.lsp.enable("csharp_ls")
 
 vim.diagnostic.config {
   severity_sort = true,

@@ -1,6 +1,99 @@
 {
   "version": "5",
+  "specifiers": {
+    "jsr:@core/unknownutil@3.18.1": "3.18.1",
+    "jsr:@core/unknownutil@^3.18.0": "3.18.1",
+    "jsr:@denops/core@7": "7.0.1",
+    "jsr:@denops/std@7.0.0": "7.0.0",
+    "jsr:@lambdalisue/async@2.1.1": "2.1.1",
+    "jsr:@std/assert@1.0.0-rc.2": "1.0.0-rc.2",
+    "jsr:@std/assert@1.0.1": "1.0.1",
+    "jsr:@std/async@1.0.1": "1.0.1",
+    "jsr:@std/encoding@1.0.1": "1.0.1",
+    "jsr:@std/fs@1": "1.0.17",
+    "jsr:@std/internal@1": "1.0.9",
+    "jsr:@std/internal@^1.0.1": "1.0.9",
+    "jsr:@std/internal@^1.0.9": "1.0.9",
+    "jsr:@std/path@1.0.2": "1.0.2",
+    "jsr:@std/path@^1.0.2": "1.0.2",
+    "jsr:@std/path@^1.0.9": "1.1.1",
+    "jsr:@std/semver@0.224.3": "0.224.3",
+    "jsr:@std/testing@0.225.3": "0.225.3",
+    "jsr:@std/ulid@1": "1.0.0"
+  },
+  "jsr": {
+    "@core/unknownutil@3.18.1": {
+      "integrity": "6aaa108b623ff971d062dd345da7ca03b97f61ae3d29c8677bff14fec11f0d76"
+    },
+    "@denops/core@7.0.1": {
+      "integrity": "ede39eec60de6d5bf0fbc0337d3e420a9689cc48afea8c71752e6c0fb630bde0"
+    },
+    "@denops/std@7.0.0": {
+      "integrity": "6fda026029958ad9b6e717a989efd824c5ce8efa464252f9982898a8588abb15",
+      "dependencies": [
+        "jsr:@core/unknownutil@^3.18.0",
+        "jsr:@denops/core",
+        "jsr:@std/fs",
+        "jsr:@std/path@^1.0.2",
+        "jsr:@std/semver",
+        "jsr:@std/ulid"
+      ]
+    },
+    "@lambdalisue/async@2.1.1": {
+      "integrity": "1fc9bc6f4ed50215cd2f7217842b18cea80f81c25744f88f8c5eb4be5a1c9ab4"
+    },
+    "@std/assert@1.0.0-rc.2": {
+      "integrity": "0484eab1d76b55fca1c3beaff485a274e67dd3b9f065edcbe70030dfc0b964d3",
+      "dependencies": [
+        "jsr:@std/internal@1"
+      ]
+    },
+    "@std/assert@1.0.1": {
+      "integrity": "13590ef8e5854f59e4ad252fd987e83239a1bf1f16cb9c69c1d123ebb807a75b",
+      "dependencies": [
+        "jsr:@std/internal@^1.0.1"
+      ]
+    },
+    "@std/async@1.0.1": {
+      "integrity": "3c7f6324a8a1b47ca657e5a349b511c9a6c2c0729e9d66b223c9ecaac0753ecb"
+    },
+    "@std/encoding@1.0.1": {
+      "integrity": "5955c6c542ebb4ce6587c3b548dc71e07a6c27614f1976d1d3887b1196cf4e65"
+    },
+    "@std/fs@1.0.17": {
+      "integrity": "1c00c632677c1158988ef7a004cb16137f870aafdb8163b9dce86ec652f3952b",
+      "dependencies": [
+        "jsr:@std/path@^1.0.9"
+      ]
+    },
+    "@std/internal@1.0.9": {
+      "integrity": "bdfb97f83e4db7a13e8faab26fb1958d1b80cc64366501af78a0aee151696eb8"
+    },
+    "@std/path@1.0.2": {
+      "integrity": "a452174603f8c620bd278a380c596437a9eef50c891c64b85812f735245d9ec7"
+    },
+    "@std/path@1.1.1": {
+      "integrity": "fe00026bd3a7e6a27f73709b83c607798be40e20c81dde655ce34052fd82ec76",
+      "dependencies": [
+        "jsr:@std/internal@^1.0.9"
+      ]
+    },
+    "@std/semver@0.224.3": {
+      "integrity": "7bb34b5ad46de2c0c73de0ca3e30081ef64b4361f66abd57c84ff1011c6a1233"
+    },
+    "@std/testing@0.225.3": {
+      "integrity": "348c24d0479d44ab3dbb4f26170f242e19f24051b45935d4a9e7ca0ab7e37780",
+      "dependencies": [
+        "jsr:@std/assert@1.0.0-rc.2"
+      ]
+    },
+    "@std/ulid@1.0.0": {
+      "integrity": "d41c3d27a907714413649fee864b7cde8d42ee68437d22b79d5de4f81d808780"
+    }
+  },
   "redirects": {
+    "https://deno.land/x/ddc_vim/base/config.ts": "https://deno.land/x/ddc_vim@v6.0.0/base/config.ts",
+    "https://deno.land/x/ddc_vim/types.ts": "https://deno.land/x/ddc_vim@v6.0.0/types.ts",
     "https://deno.land/x/std@0.184.0/async/mod.ts": "https://deno.land/std@0.184.0/async/mod.ts",
     "https://deno.land/x/std@0.184.0/streams/mod.ts": "https://deno.land/std@0.184.0/streams/mod.ts"
   },
@@ -177,6 +270,16 @@
     "https://deno.land/x/ddc_vim@v4.0.4/deps.ts": "60a5fe43f0582875f253129dbac4f61a7c14a89f4f6f238fe9f87692260788bb",
     "https://deno.land/x/ddc_vim@v4.0.4/types.ts": "0544fd47b8c978b23d5f38b0f7b11c5be1754b0380a4957e94fb219178618241",
     "https://deno.land/x/ddc_vim@v4.0.4/util.ts": "f3dabb81f50debbbb0a2d6aed26a9db770650464916ca2c81dd49c14be94855f",
+    "https://deno.land/x/ddc_vim@v6.0.0/_mods.js": "cffd43feb79e0e290ed9e187582f045f65088ca81e5c1f7778d0098fa59e6c96",
+    "https://deno.land/x/ddc_vim@v6.0.0/base/config.ts": "26ce2cc46c1b3d08fe71c7a1e361ab385dfa15d9f48d858591666349c89c2215",
+    "https://deno.land/x/ddc_vim@v6.0.0/base/filter.ts": "bacaf4d2a403a8a8711048a45864d3fa99667f7518ad27c40b6af741dbaf9da5",
+    "https://deno.land/x/ddc_vim@v6.0.0/base/source.ts": "08ca8d6fbc203d16aaaa4c66f1e829453e1d3f2ee7c8a2f46cb163809d76c268",
+    "https://deno.land/x/ddc_vim@v6.0.0/base/ui.ts": "948a5b3faf0594d536926aa17bc1d18ca4f6733f468e68748e5d7ffa0d03b3be",
+    "https://deno.land/x/ddc_vim@v6.0.0/context.ts": "da5b179d1672f65a6b470c43dd9a9c5aa483a4c71ea54437d51d5b0b35829d08",
+    "https://deno.land/x/ddc_vim@v6.0.0/deps.ts": "5171a858900ad0014948cce5b8b03dd9ca55e4dd6f21e4676f0af37d0014c04f",
+    "https://deno.land/x/ddc_vim@v6.0.0/loader.ts": "1ab4f0d868ecd2e92b469c224c3cc0f885e7629a5931d4e6c3f2d1b2f323e10d",
+    "https://deno.land/x/ddc_vim@v6.0.0/types.ts": "6b34abbe0f97c37e0e7d795eba3ade248e0bfa7c9e45dfd286a96fa85e4ed022",
+    "https://deno.land/x/ddc_vim@v6.0.0/utils.ts": "59987d52194ba27ab0888e9817e825e404f67126ef2ab04fc5a8c95ca6b99e67",
     "https://deno.land/x/denops_core@v5.0.0/denops.ts": "ffc9c6dcf873d806ae6e426661dc86d6c27f3faabaf19eea336254ee57b554cc",
     "https://deno.land/x/denops_core@v5.0.0/mod.ts": "abc31bf739a30a8cf07d54a56b7c5d5efb8105bf9dd4d6dae4866649985bc035",
     "https://deno.land/x/denops_std@v5.0.1/autocmd/common.ts": "73ad29a363948871aba4cc2e5661bef5145e671b953d3f9815d4f56efc4c70a0",

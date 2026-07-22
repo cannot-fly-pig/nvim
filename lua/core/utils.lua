@@ -16,7 +16,8 @@ local function copy_visual_lines(opts)
     copyFile:write(text)
     copyFile:close()
   end
-  io.popen('cat /tmp/copy.txt | iconv -t sjis | /mnt/c/windows/system32/clip.exe')
+  -- clip.exe misreads raw UTF-8 as CP932; UTF-16LE covers chars outside CP932 too
+  io.popen('iconv -f UTF-8 -t UTF-16LE /tmp/copy.txt | /mnt/c/windows/system32/clip.exe')
 end
 
 vim.api.nvim_create_user_command('CopyVisualLines', function(opts)

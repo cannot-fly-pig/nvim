@@ -94,15 +94,18 @@ export class Config extends BaseConfig {
       ],
     });
 
-    // Enable resolveItem for TS
-    for (const fileType of ["typescript", "typescriptreact", "tsx"]) {
-      args.contextBuilder.patchFiletype(fileType, {
-        sources: ["vsnip", "lsp", "treesitter", "around", "buffer", "file"],
-      });
-    }
-
-    // Other filetypes without resolveItem
-    for (const fileType of ["graphql", "c", "cpp"]) {
+    for (
+      const fileType of [
+        "typescript",
+        "typescriptreact",
+        "tsx",
+        "graphql",
+        "c",
+        "cpp",
+        "rust",
+        "cs",
+      ]
+    ) {
       args.contextBuilder.patchFiletype(fileType, {
         sources: ["vsnip", "lsp", "treesitter", "around", "buffer", "file"],
       });
