@@ -1,6 +1,4 @@
-local opts = { noremap = true, silent = true }
 vim.g.mapleader = ' '
-vim.keymap.set('n', '<leader>m', '<cmd>lua MiniFiles.open()<cr>', { noremap = true, silent = true, desc = 'File explorer (mini.files)' })
 
 local builtin = require('telescope.builtin')
 vim.keymap.set('n', '<leader>ff', builtin.find_files, { desc = 'Telescope find files' })

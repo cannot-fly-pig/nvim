@@ -97,6 +97,10 @@ return {
   { 'preservim/nerdcommenter' },
   { 'tpope/vim-repeat' },
   { 'lewis6991/gitsigns.nvim' },
+  {
+    'sindrets/diffview.nvim',
+    cmd = { 'DiffviewOpen', 'DiffviewFileHistory' },
+  },
   { 
     'lervag/vimtex',
     init = function()

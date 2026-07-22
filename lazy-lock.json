@@ -14,6 +14,7 @@
   "denops-popup-preview.vim": { "branch": "main", "commit": "e2c967a02f18e5f3a00b3ea216d6f7d3dcaf9d82" },
   "denops-signature_help": { "branch": "main", "commit": "f56884f3eed5af6c13cc414a092ce05ca9ad2612" },
   "denops.vim": { "branch": "main", "commit": "e82c5a94ca1154b05c9d74d6f6f58c9991b1424f" },
+  "diffview.nvim": { "branch": "main", "commit": "4516612fe98ff56ae0415a259ff6361a89419b0a" },
   "fuzzy-motion.vim": { "branch": "main", "commit": "d6ab71ebb77d7640c42db0ed152502f1b6100384" },
   "gitsigns.nvim": { "branch": "main", "commit": "31d6fb2d618bca1482b9f274751ead5f03461408" },
   "hlchunk.nvim": { "branch": "main", "commit": "fb5a16ecc4ff15772189679ffdede6ee879288ec" },
