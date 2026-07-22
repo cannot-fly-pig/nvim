@@ -99,7 +99,7 @@ return {
   { 'lewis6991/gitsigns.nvim' },
   {
     'sindrets/diffview.nvim',
-    cmd = { 'DiffviewOpen', 'DiffviewFileHistory' },
+    cmd = { 'DiffviewOpen', 'DiffviewClose', 'DiffviewFileHistory' },
   },
   { 
     'lervag/vimtex',

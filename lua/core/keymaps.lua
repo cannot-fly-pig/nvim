@@ -27,3 +27,6 @@ vim.keymap.set('n', '<leader>lf', '<cmd>lua vim.lsp.buf.code_action()<CR>', { de
 
 vim.keymap.set('n', 'ff', '<cmd>FuzzyMotion<CR>')
 
+vim.keymap.set('n', '<leader>go', '<Cmd>DiffviewOpen<CR>', { desc = 'Diffview open' })
+vim.keymap.set('n', '<leader>gc', '<Cmd>DiffviewClose<CR>', { desc = 'Diffview close' })
+
